@@ -10,7 +10,7 @@ Ensayar la defensa del kit: escribir el guion de la demo y cronometrarlo, y prac
 
 - Cómo es la defensa, el guion y las preguntas: [teoría 03](../../1-teoria/03-la-defensa.md).
 - **Haz este lab al final de la semana, con el proyecto terminado**: la demo usa `bin/kit-check`, y las pistas de `bin/doctor` que aparecen abajo son las del proyecto (paso 2).
-- `starter/romper.sh` se ejecuta en **tu equipo** y actúa como root dentro del contenedor `server`: **solo para el laboratorio**. Las respuestas, en [`solucion/README.md`](solucion/README.md): no las mires hasta haber intentado cada avería.
+- `starter/romper.sh` se ejecuta en **tu equipo** y actúa como root dentro del contenedor `server`: **solo para el laboratorio**. Las respuestas las tiene el instructor: intenta cada avería antes de consultarlas.
 - **La contraseña `alumno` es solo del laboratorio.**
 
 ## Instrucciones
@@ -73,7 +73,7 @@ Ensayar la defensa del kit: escribir el guion de la demo y cronometrarlo, y prac
    4. El arreglo, y la comprobación del procedimiento.
    5. Qué lo habría evitado.
 
-   Después de cada una, comprobad con [`solucion/README.md`](solucion/README.md). Repetid hasta que salgan las seis (`romper.sh N` para una concreta). Si `server` queda en un estado raro, déjalo como nuevo con el [lab 06](../lab-06-reconstruir-un-servidor/README.md).
+   Después de cada una, comprobad el diagnóstico con el instructor. Repetid hasta que salgan las seis (`romper.sh N` para una concreta). Si `server` queda en un estado raro, déjalo como nuevo con el [lab 06](../lab-06-reconstruir-un-servidor/README.md).
 
 5. **Las preguntas.** Contesta en voz alta, en menos de un minuto cada una, las seis preguntas de la [teoría 03](../../1-teoria/03-la-defensa.md#las-preguntas). Grábate o que te escuche tu pareja. Para cada respuesta que dudes: abre el archivo del kit que la contesta, y apunta en el guion dónde está.
 

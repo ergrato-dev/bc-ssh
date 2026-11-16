@@ -109,7 +109,7 @@ Hacer lo que hace un runner de CI: un entorno vacío (sin `~/.ssh`, sin agente) 
    - `set -x` imprime cada comando con sus variables ya expandidas: la llave entera, en el log del CI.
    - GitHub tapa los valores exactos de los secretos en el log; no lo que derives de ellos.
 
-8. **Un workflow de GitHub Actions.** Lee el del proyecto, [`ci/github-actions.yml`](../../3-proyecto/solucion/ci/github-actions.yml), y responde en `~/w/notas.md`: ¿cuándo se ejecuta?, ¿qué puede hacer su token?, ¿qué pasa si haces dos pushes seguidos?, ¿en qué paso entran los secretos y por qué solo en ese?
+8. **Un workflow de GitHub Actions.** Lee el que escribiste en el proyecto, `ci/github-actions.yml`, y responde en `~/w/notas.md`: ¿cuándo se ejecuta?, ¿qué puede hacer su token?, ¿qué pasa si haces dos pushes seguidos?, ¿en qué paso entran los secretos y por qué solo en ese?
 
 ## Criterios de éxito
 

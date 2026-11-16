@@ -9,7 +9,7 @@ Someter tu documentación a la prueba del extraño: `server` se reinstala (host 
 ## Contexto
 
 - La prueba del extraño y la forma de un procedimiento: [teoría 02](../../1-teoria/02-documentar-para-operar.md#la-prueba-del-extraño).
-- Los dos procedimientos están en el `RUNBOOK.md` de la [solución del proyecto](../../3-proyecto/solucion/RUNBOOK.md). Si ya escribiste los tuyos, usa los tuyos.
+- Usa los dos procedimientos del `RUNBOOK.md` que escribiste en el proyecto. Si aún no los tienes, pídeselos al instructor.
 - **La contraseña `alumno` es solo del laboratorio.**
 
 ## Instrucciones
