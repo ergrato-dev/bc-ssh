@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 En tu equipo, cada servidor nuevo se añade igual: alguien escribe `ssh servidor-nuevo`, ve la pregunta `Are you sure you want to continue connecting (yes/no/[fingerprint])?` y responde `yes` sin mirar. Esa respuesta es justo el momento en que un intermediario entraría en tu `known_hosts` para siempre ([teoría 03](../1-teoria/03-host-keys-y-known_hosts.md)).

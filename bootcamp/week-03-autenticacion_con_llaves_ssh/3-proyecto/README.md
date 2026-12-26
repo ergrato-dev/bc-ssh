@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Hasta ahora tu kit entra en `lab-server` con la contraseña `alumno`. Esta semana deja de necesitarla ([teoría 01](../1-teoria/01-autenticacion-con-llave-publica.md)) y aprende a dar acceso limitado a otras llaves ([teoría 03](../1-teoria/03-authorized_keys-y-opciones.md)):

@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu kit ya endurece `sshd`, salta a la red privada y firma certificados. Le faltan tres cosas que en un servidor expuesto a Internet se notan el primer día: saber si lo que anuncia es seguro, pedir algo más que una llave, y quitarse de encima a los robots. Esta semana gana:

@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu kit sabe endurecer un servidor (`bin/sshd-deploy`), pero de uno en uno y a mano. Con dos servidores es cómodo; con veinte, alguno se queda atrás. Esta semana el kit gana una forma de dejar **todos** los servidores como dice el repositorio, y de hacerlo sin ti delante:

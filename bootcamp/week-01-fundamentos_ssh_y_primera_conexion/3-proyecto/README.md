@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Entras en un equipo que administra servidores Linux. Cada mañana alguien pregunta "¿está caído `server` o es mi red?", y la respuesta suele llegar tras diez minutos de probar `ssh` a mano y mirar mensajes de error que no dicen qué capa falló.

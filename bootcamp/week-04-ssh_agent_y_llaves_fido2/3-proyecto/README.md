@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Desde la semana 03 tu kit entra con llave, pero pide la frase en cada conexión. Esta semana la pide una vez por sesión ([teoría 01](../1-teoria/01-ssh-agent.md)) sin abrir la puerta al agent forwarding ([teoría 02](../1-teoria/02-agent-forwarding-y-riesgos.md)), y aprende a crear llaves FIDO2 ([teoría 03](../1-teoria/03-llaves-fido2-sk.md)):

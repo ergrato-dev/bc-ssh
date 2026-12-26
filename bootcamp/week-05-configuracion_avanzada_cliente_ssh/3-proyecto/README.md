@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu `config` ya tiene seis semanas de opciones y dos alias. Esta semana lo preparas para crecer: los hosts pasan a archivos de `conf.d/` ([teoría 02](../1-teoria/02-include-match-y-perfiles.md)), las conexiones repetidas se reutilizan ([teoría 03](../1-teoria/03-multiplexing.md)), y un perfil deja saltarse esa reutilización cuando hace falta:
