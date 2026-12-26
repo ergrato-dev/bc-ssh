@@ -104,7 +104,7 @@ week-NN-tema_principal/
 ├── checks.json              # autograding
 ├── 0-assets/                # diagramas SVG
 ├── 1-teoria/
-├── 2-practicas/             # lab-NN/ con starter/ y solucion/
+├── 2-practicas/             # lab-NN/ con starter/
 ├── 3-proyecto/              # incremento de ssh-infra-kit
 ├── 4-recursos/
 └── 5-glosario/

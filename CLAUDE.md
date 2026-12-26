@@ -36,7 +36,7 @@ Personas que nunca usaron SSH, o que solo lo usan para entrar con contraseña. S
 
 ## Proyecto hilo conductor: `ssh-infra-kit`
 
-El estudiante construye a lo largo del bootcamp **su kit de acceso e infraestructura SSH**: configuración de cliente modular, scripts, hardening de servidor, CA de certificados y automatización. Cada `3-proyecto/starter/` parte de la `solucion/` de la semana anterior; la semana 14 entrega el kit completo. Detalle en `docs/proyecto-hilo-conductor.md`.
+El estudiante construye a lo largo del bootcamp **su kit de acceso e infraestructura SSH**: configuración de cliente modular, scripts, hardening de servidor, CA de certificados y automatización. Cada `3-proyecto/starter/` parte del resultado de la semana anterior; la semana 14 entrega el kit completo. Detalle en `docs/proyecto-hilo-conductor.md`.
 
 ## Estructura de carpetas por semana
 
@@ -51,12 +51,10 @@ week-NN-nombre_del_tema/
 │   ├── README.md              # Índice de labs con duración
 │   └── lab-NN-nombre/
 │       ├── README.md          # Objetivo, pasos numerados, salida esperada, criterios de éxito
-│       ├── starter/           # Archivos con TODOs (si el lab los necesita)
-│       └── solucion/          # Solución de referencia
+│       └── starter/           # Archivos con TODOs (si el lab los necesita)
 ├── 3-proyecto/
 │   ├── README.md              # Paso a paso + "✅ Requisitos verificables" (copia de checks.json)
-│   ├── starter/               # ssh-infra-kit de la semana anterior + TODOs
-│   └── solucion/              # ssh-infra-kit al terminar la semana
+│   └── starter/               # ssh-infra-kit de la semana anterior + TODOs
 ├── 4-recursos/
 │   ├── ebooks-free/README.md
 │   ├── videografia/README.md
@@ -80,6 +78,10 @@ Cada documento de la semana termina con la tabla `| Anterior | Siguiente |` gene
 ## Laboratorio
 
 `compose.yaml`: `client` (shell del estudiante, monta el repo en `/bc-ssh`), `server` y `bastion` en la red `publica`, `interno` solo en la red `privada` (alcanzable únicamente vía `bastion`). Usuario `alumno`, contraseña `alumno` (solo laboratorio). Host keys generadas al arrancar cada contenedor.
+
+## Soluciones: nunca en este repo
+
+Las soluciones no viven aquí, ni publicadas ni en `.gitignore`. Los labs son guiados y no llevan `solucion/`. La del proyecto va en el repo privado `ergrato-dev/bc-instructor`, en `bc-ssh/week-NN-slug/3-proyecto/solucion/`. Para validarla, cópiala temporalmente a `3-proyecto/solucion/`, corre `ENTREGA=solucion ./scripts/verificar-semana.sh NN` y bórrala antes del commit. El CI no la comprueba.
 
 ## Antes de dar una semana por terminada
 
